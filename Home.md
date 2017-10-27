@@ -1,0 +1,2 @@
+Welcome to the BlindTry wiki!
+By creating this GitHub page, I'd like to share my ideas on [MiniCreo](https://www.minicreo.com/) Side Projects to dig deeper and fulfill better in users needs, to make practice, and to  expand our vision.
